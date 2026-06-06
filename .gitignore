@@ -1,0 +1,49 @@
+/backend/bin/
+/backend/obj/
+/backend/**/bin/
+/backend/**/obj/
+
+/backend/.vs/
+/backend/.vscode/
+
+# User-specific
+/backend/*.user
+/backend/*.suo
+/backend/*.userosscache
+/backend/*.sln.docstates
+
+# Logs
+/backend/logs/
+/backend/*.log
+
+# NuGet
+/backend/packages/
+/backend/.nuget/
+/backend/*.nupkg
+/backend/*.snupkg
+
+# ASP.NET Core
+/backend/wwwroot/lib/
+/backend/wwwroot/dist/
+
+# Config / Secrets
+/backend/appsettings.Development.json
+/backend/appsettings.Local.json
+/backend/secrets.json
+/backend/*.pfx
+
+
+# =================================
+# ROOT / GENERAL
+# =================================
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+
+# Logs
+*.log
