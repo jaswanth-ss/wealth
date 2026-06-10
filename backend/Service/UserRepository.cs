@@ -22,7 +22,7 @@ namespace backend.Service
         }
         public async Task<List<UserDTO>> GetUsersAsync()
         {
-            var users = await _context.Users.ToListAsync();
+            var users = await _context.Users.Where(x => x.isActive == true).ToListAsync();
             if(users == null || users.Count == 0)
             {
                 return null;

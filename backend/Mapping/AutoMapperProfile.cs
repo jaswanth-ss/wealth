@@ -18,6 +18,10 @@ namespace backend.Mapping
             CreateMap<ExpensePaymentDTO, ExpensePaymentModel>().ReverseMap();
             CreateMap<ExpenseSummaryModel, ExpenseSummaryDTO>().ReverseMap();
             CreateMap<ExpensePlatformModel, ExpensePlatformDTO>().ReverseMap();
+            CreateMap<ExpensePlatformModel, UpdateExpensePlatformDTO>().ReverseMap();
+            CreateMap<UserModel, UpdateUserDTO>().ReverseMap();
+            CreateMap<ExpenseModel, UpdateExpenseDTO>().ReverseMap();
         }
+
     }
 }
